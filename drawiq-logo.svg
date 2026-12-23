@@ -1,0 +1,22 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Blue rounded background -->
+  <rect width="200" height="200" rx="45" fill="#E3F2FD" stroke="#2563EB" stroke-width="8"/>
+
+  <!-- Document icon -->
+  <g id="document">
+    <rect x="55" y="40" width="70" height="90" rx="4" fill="none" stroke="#1F2937" stroke-width="3"/>
+    <!-- Document fold corner -->
+    <path d="M 115 40 L 125 50 L 115 50 Z" fill="#1F2937"/>
+  </g>
+
+  <!-- Green wave inside document -->
+  <path d="M 65 65 Q 75 60 85 65 T 105 65" fill="none" stroke="#22C55E" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Magnifying glass circle -->
+  <circle cx="120" cy="115" r="28" fill="none" stroke="#2563EB" stroke-width="3"/>
+  <!-- Magnifying glass handle -->
+  <line x1="135" y1="130" x2="150" y2="145" stroke="#2563EB" stroke-width="3" stroke-linecap="round"/>
+  <!-- Crosshair in magnifying glass center -->
+  <line x1="120" y1="105" x2="120" y2="125" stroke="#F97316" stroke-width="2" stroke-linecap="round"/>
+  <line x1="110" y1="115" x2="130" y2="115" stroke="#F97316" stroke-width="2" stroke-linecap="round"/>
+</svg>
